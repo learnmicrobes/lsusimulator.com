@@ -79,15 +79,15 @@ body[data-mode=title] #unoff,body[data-mode=custom] #unoff,body[data-mode=title]
 @media (max-width:700px){#cpanel{left:0;right:0;top:auto;bottom:0;transform:none;width:auto;max-height:50vh;border-radius:14px 14px 0 0}
  .sw{width:30px;height:30px}#tcap{bottom:36px;font-size:10px}#notice{bottom:56px;font-size:10px}}
 /* first-load screen: covers the page while the 3D campus downloads and builds */
-#loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;background:radial-gradient(ellipse 120% 80% at 50% 0%,#24204a 0%,#141433 45%,#0b0d1c 100%);transition:opacity .7s ease;font-family:system-ui,sans-serif}
+#loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;text-align:center;background:radial-gradient(ellipse 110% 85% at 50% 15%,#5b2a9e 0%,#461d7c 42%,#2a1050 78%,#1c0a38 100%);transition:opacity .7s ease;font-family:system-ui,sans-serif}
 #loader.out{opacity:0;pointer-events:none}
 #loader h2{margin:0;font:300 clamp(28px,6.5vw,64px) system-ui,sans-serif;letter-spacing:.34em;padding-left:.34em}
-#loader .lsub{font-size:clamp(11px,1.8vw,14px);letter-spacing:.22em;text-transform:uppercase;opacity:.75}
-#loader .lbar{margin-top:34px;width:min(240px,64vw);height:2px;border-radius:2px;background:rgba(255,255,255,.14);overflow:hidden}
-#loader .lfill{height:100%;background:#fff;transform-origin:left center;transform:scaleX(.02);animation:cwFill 14s cubic-bezier(.12,.7,.25,1) forwards;will-change:transform}
-#loader .lmsg{margin-top:4px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.6;min-height:1.3em}
-#loader .ltip{position:absolute;left:50%;bottom:clamp(54px,9vh,90px);transform:translateX(-50%);width:min(440px,86vw);font-size:13px;line-height:1.55;letter-spacing:.02em;opacity:.7}
-#loader .lnote{position:absolute;left:0;right:0;bottom:16px;font-size:11px;letter-spacing:.06em;opacity:.45}
+#loader .lsub{font-size:clamp(11px,1.8vw,14px);letter-spacing:.22em;text-transform:uppercase;color:#fdd023;opacity:.9}
+#loader .lbar{margin-top:34px;width:min(240px,64vw);height:2px;border-radius:2px;background:rgba(255,255,255,.18);overflow:hidden}
+#loader .lfill{height:100%;background:#fdd023;transform-origin:left center;transform:scaleX(.02);animation:cwFill 14s cubic-bezier(.12,.7,.25,1) forwards;will-change:transform}
+#loader .lmsg{margin-top:4px;font-size:11px;letter-spacing:.24em;text-transform:uppercase;opacity:.7;min-height:1.3em}
+#loader .ltip{position:absolute;left:50%;bottom:clamp(54px,9vh,90px);transform:translateX(-50%);width:min(440px,86vw);font-size:13px;line-height:1.55;letter-spacing:.02em;opacity:.8}
+#loader .lnote{position:absolute;left:0;right:0;bottom:16px;font-size:11px;letter-spacing:.06em;opacity:.55}
 #loader.err .lbar,#loader.err .ltip{display:none}
 #loader.err .lmsg{margin-top:22px;opacity:.9;letter-spacing:.06em;text-transform:none;font-size:14px;max-width:min(420px,86vw);line-height:1.5}
 @keyframes cwFill{to{transform:scaleX(.9)}}
